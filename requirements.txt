@@ -1,0 +1,7 @@
+PyQt5
+numpy
+scipy
+librosa
+pydub
+pyqtgraph
+sounddevice
